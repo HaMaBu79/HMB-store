@@ -3,7 +3,7 @@
     {
       "id": "hmbtivi",
       "name": "HMB TIVI",
-      "category": "truyen-hinh",
+      "category": "TRUYỀN HÌNH",
       "description": "Xem truyền hình trực tuyến miễn phí, hỗ trợ nhiều kênh VTV, VTC, HTV...; có chức năng gọi kênh bằng Google Voice tiện lợi cho người lớn.
 - ĐỂ SỬ DỤNG ĐƯỢC APP, VUI LÒNG LIÊN HỆ ADMIN ĐỂ MUA APP 
 - LIÊN HỆ ADMIN: THÔNG TIN SẼ HIỆN LÊN KHI VÀO APP",
@@ -15,7 +15,7 @@
     {
       "id": "cleaner-ram-tu-dong-pro",
       "name": "Cleaner RAM tự động PRO",
-      "category": "quan-ly",
+      "category": "QUẢN LÝ",
       "version": "1.0",
       "icon": "",
       "apk": "https://raw.githubusercontent.com/HaMaBu79/carot-store/main/apk/Cleaner%20RAM%20t%E1%BB%B1%20%C4%91%E1%BB%99ng%20PRO_1.0.apk",
@@ -34,7 +34,7 @@
     {
       "id": "cho-phim-tv",
       "name": "Cho Phim TV",
-      "category": "phim",
+      "category": "",
       "version": "1.1.0",
       "icon": "",
       "apk": "https://raw.githubusercontent.com/HaMaBu79/carot-store/main/apk/Cho%20Phim%20TV_1.1.0.apk",
