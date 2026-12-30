@@ -32,13 +32,13 @@
       "featured": false
     },
     {
-      "id": "cho-phim-tv",
-      "name": "Cho Phim TV",
-      "category": "PHIM",
+      "id": "remote-hmb-karaok",
+      "name": "Remote HMB Karaok",
+      "category": "Giải Trí",
       "version": "1.1.0",
       "icon": "",
-      "apk": "https://raw.githubusercontent.com/HaMaBu79/carot-store/main/apk/Cho%20Phim%20TV_1.1.0.apk",
-      "featured": false
+      "apk": "https://github.com/HaMaBu79/HMB-store/blob/main/apk/Remote%20HMB%20Smart%20Karaoke_1.0.1.apk",
+      "featured": true
     }
   ]
 }
