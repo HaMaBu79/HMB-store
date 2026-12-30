@@ -13,23 +13,14 @@
       "featured": true
     },
     {
-      "id": "hmbsmartkaraok",
-      "name": "HMB Smart Karaok",
+      "id": "HMB-Karaok",
+      "name": "HMB SMART KARAOK",
       "category": "Giải Trí",
+      "description": "hát karaok và chọn bài thông qua link wweb hoặc app remote, tựa như các quán hát karaok",
       "version": "1.0.2",
       "icon": "https://raw.githubusercontent.com/HaMaBu79/HMB-store/main/icons/HMB%20Smart%20Karaoke.png",
       "apk": "https://raw.githubusercontent.com/HaMaBu79/HMB-store/main/apk/HMB%20Smart%20Karaoke_1.0.2.apk",
       "featured": true
-    },
-    {
-      "id": "downloader",
-      "name": "Downloader",
-      "category": "Download",
-      "description": "App hỗ trợ dơnlad apk qua mã code",
-      "version": "1.1.0",
-      "icon": "",
-      "apk": "https://raw.githubusercontent.com/HaMaBu79/carot-store/main/apk/Downloader_2.0.4-ForGoogleAndroidDevices.apks",
-      "featured": false
     },
     {
       "id": "remote-hmb-karaok",
