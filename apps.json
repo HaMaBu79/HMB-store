@@ -18,7 +18,7 @@
       "category": "Giải Trí",
       "version": "1.0.2",
       "icon": "https://raw.githubusercontent.com/HaMaBu79/HMB-store/main/icons/HMB%20Smart%20Karaoke.png",
-      "apk": "https://github.com/HaMaBu79/HMB-store/blob/main/apk/HMB%20Smart%20Karaoke_1.0.2.apk",
+      "apk": "https://raw.githubusercontent.com/HaMaBu79/HMB-store/main/apk/HMB%20Smart%20Karaoke_1.0.2.apk",
       "featured": true
     },
     {
@@ -37,7 +37,7 @@
       "category": "Giải Trí",
       "version": "1.0.1",
       "icon": "",
-      "apk": "https://github.com/HaMaBu79/HMB-store/blob/main/apk/Remote%20HMB%20Smart%20Karaoke_1.0.1.apk",
+      "apk": "https://raw.githubusercontent.com/HaMaBu79/HMB-store/main/apk/Remote%20HMB%20Smart%20Karaoke_1.0.1.apk",
       "featured": true
     }
   ]
