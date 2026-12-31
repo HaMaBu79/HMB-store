@@ -28,9 +28,9 @@
       "category": "GIẢI TRÍ",
       "description": "YOUTBE KHÔNG QUẢNG CÁO, CÓ ĐỀ XUẤT VIDEO NGOÀI GIAO DIỆN",
       "version": "1.0",
-      "icon": "https://raw.githubusercontent.com/HaMaBu79/HMB-store/main/icons/HMB%20SMART%20KARAOKE.png",
+      "icon": "https://raw.githubusercontent.com/HaMaBu79/HMB-store/main/icons/youtube.png",
       "apk": "https://drive.google.com/file/d/1JOjK1xseD7G9VgVUNCAS63SPPp1nw6lp/view?usp=drive_link",
-      "featured": true
+      "featured": 
     },
     {
       "id": "COBETV",
