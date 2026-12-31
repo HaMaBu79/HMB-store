@@ -5,8 +5,8 @@
       "name": "HMB TIVI",
       "category": "TRUYỀN HÌNH",
       "description": "Xem truyền hình trực tuyến miễn phí, hỗ trợ nhiều kênh VTV, VTC, HTV...; có chức năng gọi kênh bằng Google Voice tiện lợi cho người lớn.
-- ĐỂ SỬ DỤNG ĐƯỢC APP, VUI LÒNG LIÊN HỆ ADMIN ĐỂ MUA APP 
-- LIÊN HỆ ADMIN: THÔNG TIN SẼ HIỆN LÊN KHI VÀO APP",
+                      - ĐỂ SỬ DỤNG ĐƯỢC APP, VUI LÒNG LIÊN HỆ ADMIN ĐỂ MUA APP 
+                      - LIÊN HỆ ADMIN: THÔNG TIN SẼ HIỆN LÊN KHI VÀO APP",
       "version": "3.1.0",
       "icon": "https://raw.githubusercontent.com/HaMaBu79/carot-store/refs/heads/main/icons/icon%20HMBTiVi.png",
       "apk": "https://raw.githubusercontent.com/HaMaBu79/hmbtv-updates/main/updateapk/HMBTIVI_V16.apk",
@@ -14,18 +14,29 @@
     },
     {
       "id": "HMB-Karaok",
-      "name": "HMB SMART KARAOK",
-      "category": "Giải Trí",
-      "description": "hát karaok và chọn bài thông qua link wweb hoặc app remote, tựa như các quán hát karaok",
+      "name": "HMB SMART KARAOKE",
+      "category": "GIẢI TRÍ",
+      "description": "Hát karaoke và chọn bài thông qua link wweb hoặc app remote, tựa như các quán hát karaok",
       "version": "1.0.2",
       "icon": "https://raw.githubusercontent.com/HaMaBu79/HMB-store/main/icons/HMB%20SMART%20KARAOKE.png",
       "apk": "https://raw.githubusercontent.com/HaMaBu79/HMB-store/main/apk/HMB%20Smart%20Karaoke_1.0.2.apk",
       "featured": true
     },
     {
+      "id": "COBETV",
+      "name": "CÔBE PHIM ",
+      "category": "PHIM",
+      "description": "Ứng dụng xem phim",
+      "version": "1.0.39",
+      "icon": "https://drive.google.com/file/d/1Z6cY09EQ7YaTPrIj_tkNPHNGWPbevM6h/view?usp=sharing",
+      "apk": "https://drive.google.com/file/d/1hKVXklPZcw0hTgi0kEYLXU9YrQvuGsuY/view?usp=sharing",
+      "featured": true
+    },
+    {
       "id": "remote-hmb-karaok",
       "name": "Remote HMB SMART KARAOK",
-      "category": "Giải Trí",
+      "category": "GIẢI TRÍ",
+      "description": "APK sử đụng trên thiết bị điện thoại hoặc tab để chọn bài hát thay cho web, tiện lợi cho các quán hát.",
       "version": "1.0.1",
       "icon": "",
       "apk": "https://raw.githubusercontent.com/HaMaBu79/HMB-store/main/apk/Remote%20HMB%20Smart%20Karaoke_1.0.1.apk",
