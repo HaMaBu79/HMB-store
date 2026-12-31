@@ -23,11 +23,31 @@
       "featured": true
     },
     {
+      "id": "remote-hmb-karaok",
+      "name": "Remote HMB SMART KARAOK",
+      "category": "KARAOKE",
+      "description": "APK sử đụng trên thiết bị điện thoại hoặc tab để chọn bài hát thay cho web, tiện lợi cho các quán hát.",
+      "version": "1.0.1",
+      "icon": "https://raw.githubusercontent.com/HaMaBu79/HMB-store/main/icons/HMB%20SMART%20KARAOKE.png",
+      "apk": "https://raw.githubusercontent.com/HaMaBu79/HMB-store/main/apk/Remote%20HMB%20Smart%20Karaoke_1.0.1.apk",
+      "featured": true
+    },
+    {
       "id": "YOUTUBE",
       "name": "YOUTUBE KHÔGN QUẢNG CÁO",
       "category": "GIẢI TRÍ",
       "description": "YOUTBE KHÔNG QUẢNG CÁO, CÓ ĐỀ XUẤT VIDEO NGOÀI GIAO DIỆN",
       "version": "1.0",
+      "icon": "https://raw.githubusercontent.com/HaMaBu79/HMB-store/main/icons/youtube.png",
+      "apk": "https://drive.google.com/file/d/1o2U8rzGAkgQ9MFOJRG3jNYUpd9WLPv1T/view?usp=drivesdk",
+      "featured": true
+    },
+    {
+      "id": "YOUTUBE",
+      "name": "YOUTUBE KHÔGN QUẢNG CÁO",
+      "category": "GIẢI TRÍ",
+      "description": "YOUTBE KHÔNG QUẢNG CÁO, KHÔNG ĐỀ XUẤT VIDEO NGOÀI GIAO DIỆN",
+      "version": "1.0.2",
       "icon": "https://raw.githubusercontent.com/HaMaBu79/HMB-store/main/icons/youtube.png",
       "apk": "https://drive.google.com/file/d/1JOjK1xseD7G9VgVUNCAS63SPPp1nw6lp/view?usp=drive_link",
       "featured": true
@@ -40,16 +60,6 @@
       "version": "1.0.39",
       "icon": "https://raw.githubusercontent.com/HaMaBu79/HMB-store/main/icons/cobephim.png",
       "apk": "https://drive.google.com/uc?export=view&id=1hKVXklPZcw0hTgi0kEYLXU9YrQvuGsuY",
-      "featured": true
-    },
-    {
-      "id": "remote-hmb-karaok",
-      "name": "Remote HMB SMART KARAOK",
-      "category": "KARAOKE",
-      "description": "APK sử đụng trên thiết bị điện thoại hoặc tab để chọn bài hát thay cho web, tiện lợi cho các quán hát.",
-      "version": "1.0.1",
-      "icon": "https://raw.githubusercontent.com/HaMaBu79/HMB-store/main/icons/HMB%20SMART%20KARAOKE.png",
-      "apk": "https://raw.githubusercontent.com/HaMaBu79/HMB-store/main/apk/Remote%20HMB%20Smart%20Karaoke_1.0.1.apk",
       "featured": true
     }
   ]
