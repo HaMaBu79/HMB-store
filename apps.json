@@ -38,7 +38,7 @@
       "category": "GIẢI TRÍ",
       "description": "APK sử đụng trên thiết bị điện thoại hoặc tab để chọn bài hát thay cho web, tiện lợi cho các quán hát.",
       "version": "1.0.1",
-      "icon": "",
+      "icon": "https://raw.githubusercontent.com/HaMaBu79/HMB-store/main/icons/HMB%20SMART%20KARAOKE.png",
       "apk": "https://raw.githubusercontent.com/HaMaBu79/HMB-store/main/apk/Remote%20HMB%20Smart%20Karaoke_1.0.1.apk",
       "featured": true
     }
