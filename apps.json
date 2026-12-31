@@ -15,7 +15,7 @@
     {
       "id": "HMB-Karaok",
       "name": "HMB SMART KARAOKE",
-      "category": "GIẢI TRÍ",
+      "category": "KARAOKE",
       "description": "Hát karaoke và chọn bài thông qua link wweb hoặc app remote, tựa như các quán hát karaok",
       "version": "1.0.2",
       "icon": "https://raw.githubusercontent.com/HaMaBu79/HMB-store/main/icons/HMB%20SMART%20KARAOKE.png",
@@ -45,7 +45,7 @@
     {
       "id": "remote-hmb-karaok",
       "name": "Remote HMB SMART KARAOK",
-      "category": "GIẢI TRÍ",
+      "category": "KARAOKE",
       "description": "APK sử đụng trên thiết bị điện thoại hoặc tab để chọn bài hát thay cho web, tiện lợi cho các quán hát.",
       "version": "1.0.1",
       "icon": "https://raw.githubusercontent.com/HaMaBu79/HMB-store/main/icons/HMB%20SMART%20KARAOKE.png",
