@@ -17,7 +17,7 @@
       "name": "HMB SMART KARAOKE",
       "category": "KARAOKE",
       "description": "Hát karaoke và chọn bài thông qua link wweb hoặc app remote, tựa như các quán hát karaok",
-      "version": "1.0.2",
+      "version": "1.0.8",
       "icon": "https://raw.githubusercontent.com/HaMaBu79/HMB-store/main/icons/HMB%20SMART%20KARAOKE.png",
       "apk": "https://hmbsmartkaraok.duckdns.org:32028/dl/HMB-Smart-Karaoke-1.0.8.apk",
       "featured": true
